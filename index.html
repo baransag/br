@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MUHAMMAD H@snain</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    scroll-behavior:smooth;
+}
+.hero{
+    position:relative;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab") center/cover no-repeat;
+    height:100vh;
+    color:#fff;
+}
+.hero .logo{
+    font-size:3rem;
+    font-weight:700;
+    background:rgba(0,0,0,.6);
+    padding:15px 30px;
+    letter-spacing:2px;
+}
+.project-img{
+    position:relative;
+    overflow:hidden;
+    border-radius:8px;
+}
+.project-img img{
+    transition:.4s ease;
+}
+.project-img:hover img{
+    transform:scale(1.12);
+}
+.overlay{
+    position:absolute;
+    top:10px;
+    left:10px;
+    background:#000;
+    color:#fff;
+    padding:6px 14px;
+    font-size:14px;
+    border-radius:4px;
+}
+.team-img{
+    height:220px;
+    object-fit:cover;
+    width:100%;
+}
+footer{
+    background:#000;
+    color:#fff;
+    padding:20px 0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+<div class="container">
+<a class="navbar-brand fw-bold" href="#">BR Architects</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse justify-content-end" id="nav">
+<ul class="navbar-nav">
+<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- Hero -->
+<section class="hero d-flex justify-content-center align-items-center">
+<div class="logo text-center">BR <span class="text-muted">Architects</span></div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="py-5">
+<div class="container">
+<h2 class="fw-bold">Projects</h2>
+<hr>
+
+<div class="row g-4 mt-3">
+
+<div class="col-lg-3 col-md-4 col-sm-6 project-img">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" class="img-fluid">
+<div class="overlay">Summer House</div>
+</div>
+
+<div class="col-lg-3 col-md-4 col-sm-6 project-img">
+<img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994" class="img-fluid">
+<div class="overlay">Summer House</div>
+</div>
+
+<div class="col-lg-3 col-md-4 col-sm-6 project-img">
+<img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914" class="img-fluid">
+<div class="overlay">Brick House</div>
+</div>
+
+<div class="col-lg-3 col-md-4 col-sm-6 project-img">
+<img src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c" class="img-fluid">
+<div class="overlay">Brick House</div>
+</div>
+
+<div class="col-lg-3 col-md-4 col-sm-6 project-img">
+<img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750" class="img-fluid">
+<div class="overlay">Renovated</div>
+</div>
+
+<div class="col-lg-3 col-md-4 col-sm-6 project-img">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c" class="img-fluid">
+<div class="overlay">Renovated</div>
+</div>
+
+<div class="col-lg-3 col-md-4 col-sm-6 project-img">
+<img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf" class="img-fluid">
+<div class="overlay">Barn House</div>
+</div>
+
+<div class="col-lg-3 col-md-4 col-sm-6 project-img">
+<img src="https://images.unsplash.com/photo-1613977257363-707ba9348227" class="img-fluid">
+<div class="overlay">Barn House</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-5 bg-light">
+<div class="container">
+<h2 class="fw-bold">About</h2>
+<hr>
+<p>We are a creative architecture studio delivering modern, elegant and functional designs with passion.</p>
+
+<div class="row g-4 mt-4">
+
+<div class="col-md-3">
+<img src="https://images.unsplash.com/photo-1603415526960-f7e0328c63b1" class="team-img rounded">
+<h5 class="mt-3">John Doe</h5>
+<p class="text-muted">CEO & Founder</p>
+<button class="btn btn-outline-dark w-100">Contact</button>
+</div>
+
+<div class="col-md-3">
+<img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6" class="team-img rounded">
+<h5 class="mt-3">Jane Doe</h5>
+<p class="text-muted">Architect</p>
+<button class="btn btn-outline-dark w-100">Contact</button>
+</div>
+
+<div class="col-md-3">
+<img src="https://images.unsplash.com/photo-1557862921-37829c790f19" class="team-img rounded">
+<h5 class="mt-3">Mike Ross</h5>
+<p class="text-muted">Architect</p>
+<button class="btn btn-outline-dark w-100">Contact</button>
+</div>
+
+<div class="col-md-3">
+<img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" class="team-img rounded">
+<h5 class="mt-3">Dan Star</h5>
+<p class="text-muted">Architect</p>
+<button class="btn btn-outline-dark w-100">Contact</button>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-5">
+<div class="container">
+<h2 class="fw-bold">Contact</h2>
+<hr>
+<p>Lets get in touch and talk about your next project.</p>
+
+<form class="mt-4">
+<input class="form-control mb-3" placeholder="Name">
+<input class="form-control mb-3" placeholder="Email">
+<input class="form-control mb-3" placeholder="Subject">
+<input class="form-control mb-3" placeholder="Message">
+<button class="btn btn-dark">SEND MESSAGE</button>
+</form>
+</div>
+</section>
+
+<!-- STREET VIEW IMAGE (YOUR IMAGE) -->
+<section>
+<img src="images/WhatsApp Image 2026-01-04 at 9.59.10 PM.jpeg"
+     class="img-fluid w-100"
+     style="max-height:450px; object-fit:cover;"
+     alt="Street View">
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+<p>Powered by <a href="#" class="text-white">hasnain farooq </a></p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
